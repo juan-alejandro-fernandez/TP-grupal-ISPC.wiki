@@ -1,0 +1,17 @@
+# TP-grupal-ISPC
+RETROSPECTIVA:
+En aspectos generales el funcionamiento del grupo para la realización del trabajo fue positivo, aunque comenzamos con algunos inconvenientes en cuanto a la comunicación y organización, pudimos superalos para cumplir en tiempo y forma con las actividades. Cabe destacar que la gran mayoría de nuestros compañeros abandonó la carrera y por lo que debimos adaptar las actividades a un número menor de participantes.
+
+Ceremonia Proyecto Integrador:
+https://ideaboardz.com/for/Ceremonia%20Proyecto%20Integrador/4601086
+
+Grupo: 
+- María Fernández
+  rama: desarrolladoraMFernandez
+  usuario: mariiifer
+- Juan Fernández
+  rama: desarrolladorJFernandez
+  usuario: JuanAlejandroFernandez
+- Lucía Soler
+  rama: desarrolladoraLSoler
+  usuario: luciasoler14
