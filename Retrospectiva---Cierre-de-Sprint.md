@@ -6,12 +6,6 @@ Ceremonia Proyecto Integrador:
 https://ideaboardz.com/for/Ceremonia%20Proyecto%20Integrador/4601086
 
 Grupo: 
-- María Fernández
-  rama: desarrolladoraMFernandez
-  usuario: mariiifer
-- Juan Fernández
-  rama: desarrolladorJFernandez
-  usuario: JuanAlejandroFernandez
-- Lucía Soler
-  rama: desarrolladoraLSoler
-  usuario: luciasoler14
+- María Fernández · rama: desarrolladoraMFernandez · usuario: mariiifer
+- Juan Fernández · rama: desarrolladorJFernandez · usuario: JuanAlejandroFernandez
+- Lucía Soler · rama: desarrolladoraLSoler · usuario: luciasoler14
